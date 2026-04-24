@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python -c \"import config, distance_estimator, tracker, utils; e=distance_estimator.DistanceEstimator\\(\\); e.set_frame_size\\(1280,720\\); print\\(e.estimate\\(\\(100,100,300,650\\)\\)\\); print\\(e.estimate\\(\\(100,0,300,720\\)\\)\\)\")"
+      "Bash(python -c \"import config, distance_estimator, tracker, utils; e=distance_estimator.DistanceEstimator\\(\\); e.set_frame_size\\(1280,720\\); print\\(e.estimate\\(\\(100,100,300,650\\)\\)\\); print\\(e.estimate\\(\\(100,0,300,720\\)\\)\\)\")",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)"
     ]
   }
 }
